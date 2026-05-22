@@ -1,65 +1,196 @@
-import Image from "next/image";
-
 export default function Home() {
+  const skills = [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React",
+    "Node.js",
+    "MongoDB",
+    "Python",
+    "Java",
+    "SQL",
+    "GitHub",
+    "Blockchain",
+    "AI",
+  ];
+
+  const projects = [
+    {
+      title: "Auto Gear E-Commerce Website",
+      description:
+        "Built a full-stack car accessories e-commerce website using PHP and MySQL with authentication.",
+    },
+    {
+      title: "AI Apartment Management System",
+      description:
+        "Developed an AI-powered apartment management system using MongoDB and Node.js.",
+    },
+    {
+      title: "Online Examination System",
+      description:
+        "Created a secure online exam platform with timer-based tests and automatic result generation.",
+    },
+    {
+      title: "Personal Finance Management App",
+      description:
+        "Built an application to track income and expenses with monthly reports and analytics.",
+    },
+  ];
+
   return (
-    <div className="flex flex-col flex-1 items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex flex-1 w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
-          </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+    <main className="min-h-screen bg-black text-white px-6 py-10">
+      <section className="max-w-6xl mx-auto">
+        {/* HERO SECTION */}
+
+        <h1 className="text-6xl font-bold mb-4 text-cyan-400">
+          Raj Nandini Singh
+        </h1>
+
+        <p className="text-xl text-gray-300 mb-6">
+          Computer Science Engineering Student | Full Stack Developer | AI Enthusiast
+        </p>
+
+        <div className="flex gap-4 flex-wrap mb-12">
+          <a
+            href="mailto:rknandinisingh19052005@gmail.com"
+            className="bg-cyan-500 text-black px-5 py-3 rounded-xl font-semibold"
+          >
+            Contact Me
+          </a>
+
+          <a
+            href="https://github.com/rajnandini1905"
+            target="_blank"
+            className="border border-cyan-400 px-5 py-3 rounded-xl"
+          >
+            GitHub
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/raj-nandini-singh-a18937298/"
+            target="_blank"
+            className="border border-cyan-400 px-5 py-3 rounded-xl"
+          >
+            LinkedIn
+          </a>
+        </div>
+
+        {/* ABOUT */}
+
+        <section className="mb-16">
+          <h2 className="text-4xl font-bold mb-6">About Me</h2>
+
+          <p className="text-gray-300 text-lg leading-8">
+            Passionate Computer Science Engineering student with strong interests
+            in Software Development, AI, Blockchain, Cloud Computing, and Full
+            Stack Web Development. Experienced in building real-world projects
+            and solving problems using modern technologies.
           </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
+        </section>
+
+        {/* SKILLS */}
+
+        <section className="mb-16">
+          <h2 className="text-4xl font-bold mb-6">Skills</h2>
+
+          <div className="flex flex-wrap gap-4">
+            {skills.map((skill, index) => (
+              <div
+                key={index}
+                className="bg-gray-900 px-5 py-3 rounded-xl border border-gray-700"
+              >
+                {skill}
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* EXPERIENCE */}
+
+        <section className="mb-16">
+          <h2 className="text-4xl font-bold mb-6">Experience</h2>
+
+          <div className="bg-gray-900 p-6 rounded-2xl border border-gray-700">
+            <h3 className="text-2xl font-semibold text-cyan-400 mb-2">
+              Tech Volunteer – NGO Technical Support Team
+            </h3>
+
+            <p className="text-gray-400 mb-4">
+              June 2025 – Present
+            </p>
+
+            <p className="text-gray-300 leading-7">
+              Responsible for website updates and maintenance to improve user experience.
+            </p>
+          </div>
+        </section>
+
+        {/* PROJECTS */}
+
+        <section className="mb-16">
+          <h2 className="text-4xl font-bold mb-6">Projects</h2>
+
+          <div className="grid md:grid-cols-2 gap-8">
+            {projects.map((project, index) => (
+              <div
+                key={index}
+                className="bg-gray-900 p-6 rounded-2xl border border-gray-700"
+              >
+                <h3 className="text-2xl font-semibold text-cyan-400 mb-3">
+                  {project.title}
+                </h3>
+
+                <p className="text-gray-300 leading-7">
+                  {project.description}
+                </p>
+              </div>
+            ))}
+          </div>
+        </section>
+
+        {/* ACHIEVEMENTS */}
+
+        <section className="mb-16">
+          <h2 className="text-4xl font-bold mb-6">Achievements</h2>
+
+          <div className="space-y-4 text-gray-300">
+            <p>• Represented college in Smart India Hackathon (SIH) 2025.</p>
+
+            <p>
+              • Published research paper in IJRMETS 2025 —
+              “Interoperability in Healthcare Using Blockchain”.
+            </p>
+
+            <p>• Python for Everybody – Coursera</p>
+
+            <p>• SQL for Data Analysis – LinkedIn Learning</p>
+
+            <p>• Data Fundamentals – IBM</p>
+          </div>
+        </section>
+
+        {/* EDUCATION */}
+
+        <section className="mb-16">
+          <h2 className="text-4xl font-bold mb-6">Education</h2>
+
+          <div className="bg-gray-900 p-6 rounded-2xl border border-gray-700">
+            <h3 className="text-2xl font-semibold mb-2">
+              Jain University
+            </h3>
+
+            <p className="text-gray-300">
+              B.Tech in Computer Science Engineering | CGPA: 9.0/10
+            </p>
+          </div>
+        </section>
+
+        {/* FOOTER */}
+
+        <footer className="border-t border-gray-800 pt-8 text-center text-gray-500">
+          © 2026 Raj Nandini Singh. All rights reserved.
+        </footer>
+      </section>
+    </main>
   );
 }
